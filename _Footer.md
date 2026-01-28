@@ -1,7 +1,9 @@
 Related pages:
-
-– [[Adapting the Model to Real Systems]]
+– [[Reading the Pipeline]]
 – [[Audit Outputs & Review]]
-– [[Change Log & Design Evolution]]
+– [[Design Trade-Offs & Limitations]]
+– [[Adapting the Model to Real Systems]]
+– [[Comparing This Model to Real Systems (Without Naming Them)]]
+– [[Questions for Reviewers]]
 
 
