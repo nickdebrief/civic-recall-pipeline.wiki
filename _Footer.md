@@ -1,2 +1,7 @@
-Adapting the Model to Real Systems:
-https://github.com/nickdebrief/civic-recall-pipeline/wiki/Adapting-the-Model-to-Real-Systems
+---
+
+Related pages:
+– Reading the Pipeline  
+– Design Trade-Offs & Limitations  
+– Comparing This Model to Real Systems (Without Naming Them)
+
