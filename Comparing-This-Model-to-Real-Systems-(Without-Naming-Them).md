@@ -105,3 +105,5 @@ This repository exists to make those alternatives concrete.
 	•	❌ A demand for identical implementation
 
 It is a reference lens, not a judgment.
+
+For questions reviewers may wish to ask when applying this comparison, see: [[Questions for Reviewers]]
