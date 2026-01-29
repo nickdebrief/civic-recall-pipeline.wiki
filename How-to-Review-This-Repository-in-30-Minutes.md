@@ -116,6 +116,8 @@ You are not expected to agree with it.
 
 You are expected to understand it.
 
+Begin with Reading the Pipeline for a concrete walk-through of the model.
+
 ⸻
 
 **Closing Note for Reviewers**
@@ -124,3 +126,5 @@ This repository is not an argument.
 It is an example.
 
 Its value lies in making certain design choices visible, discussable, and reviewable — especially in domains where such choices are often hidden behind complexity or scale.
+
+Next: [[Reading the Pipeline]]
