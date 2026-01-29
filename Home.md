@@ -9,6 +9,8 @@ It exists solely as a design reference.
 
 The project demonstrates — in plain language and plain code — how decision pipelines that affect visibility, ranking, or inclusion of information might be structured so that outcomes are explainable and reviewable.
 
+How to Review This Repository in 30 Minutes → [[Reading the Pipeline]] → [[Audit Outputs & Review]] → [[Design-Trade‐Offs-&-Limitations]] → [[Comparing This Model to Real Systems (Without Naming Them)]]
+
 ⸻
 
 **What This Project Is**
