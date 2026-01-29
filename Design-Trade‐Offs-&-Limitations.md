@@ -153,3 +153,5 @@ They define its boundaries.
 
 This page exists to ensure that the boundaries of the civic-recall-pipeline are clear, deliberate, and reviewable.
 
+Next: [[Comparing This Model to Real Systems (Without Naming Them)]]
+
