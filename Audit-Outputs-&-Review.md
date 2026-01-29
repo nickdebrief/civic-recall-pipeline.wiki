@@ -147,3 +147,5 @@ then the path to that decision should be reconstructible.
 This page describes one way to make that reconstruction possible.
 
 This page assumes familiarity with the pipeline stages described in [[Reading the Pipeline]].
+
+Next: [[Design-Trade‐Offs-&-Limitations]]
