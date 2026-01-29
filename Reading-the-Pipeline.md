@@ -132,3 +132,5 @@ This pipeline is a reference artifact, not a normative standard.
 
 Different systems may reasonably adopt different rules or priorities.
 What matters here is that decisions are explicit, reviewable, and documented.
+
+For how these stages are reviewed after execution, see [[Audit Outputs & Review]]
