@@ -2,6 +2,8 @@ What This Reference Model Does — and Does Not — Attempt to Solve
 
 This page outlines the deliberate design trade-offs and known limitations of the civic-recall-pipeline reference model.
 
+This page complements the structural description in [[Reading the Pipeline]].
+
 The intent is to clarify scope, not to claim completeness.
 
 ⸻
