@@ -128,7 +128,7 @@ Its function is to make judgment possible by others.
 
 **Why Post-Hoc Audit Matters**
 
-Many accountability failures arise not from explicit decisions, but from:
+Many accountability gaps can arise from explicit decisions, but from:
 	•	silent exclusions,
 	•	opaque prioritisation,
 	•	or untraceable rule interactions.
