@@ -4,6 +4,8 @@ Project Context & Design Rationale
 
 The civic-recall-pipeline repository is a small, public reference implementation intended to illustrate how civic or public-interest information systems could be designed to support transparency, procedural clarity, and post-hoc review.
 
+This Wiki is structured to support independent review.
+
 It is not a live system, a policy proposal, or a critique of any specific platform or institution.
 It exists solely as a design reference.
 
