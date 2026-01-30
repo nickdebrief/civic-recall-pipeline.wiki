@@ -6,6 +6,8 @@ The civic-recall-pipeline repository is a small, public reference implementation
 
 This Wiki is structured to support independent, third-party review.
 
+Example audit artifacts produced by the reference pipeline are available in [`/docs/examples/`](https://github.com/nickdebrief/civic-recall-pipeline/tree/main/docs/examples).
+
 It is not a live system, a policy proposal, or a critique of any specific platform or institution.
 It exists solely as a design reference.
 
