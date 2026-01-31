@@ -65,6 +65,8 @@ The repository is offered as a neutral educational artifact.
 It does not advocate a specific policy outcome or regulatory framework.
 It is intended to support discussion, analysis, teaching, and comparison across different approaches to accountability-oriented system design.
 
+Some civil-society organisations have indicated that, due to institutional role constraints, they do not typically evaluate neutral technical reference implementations in the absence of a live case.
+
 ⸻
 
 **Related Conceptual Work**
